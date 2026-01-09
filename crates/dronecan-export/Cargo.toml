@@ -1,0 +1,16 @@
+[package]
+name = "dronecan-export"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+dronecan-core = { path = "../dronecan-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+csv = { workspace = true }
+bincode = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }

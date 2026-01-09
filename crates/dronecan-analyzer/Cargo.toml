@@ -1,0 +1,17 @@
+[package]
+name = "dronecan-analyzer"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+dronecan-core = { path = "../dronecan-core" }
+dronecan-parser = { path = "../dronecan-parser" }
+dronecan-monitor = { path = "../dronecan-monitor" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }

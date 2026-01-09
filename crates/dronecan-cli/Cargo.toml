@@ -1,0 +1,28 @@
+[package]
+name = "dronecan-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "dronecan"
+path = "src/main.rs"
+
+[dependencies]
+dronecan-core = { path = "../dronecan-core" }
+dronecan-parser = { path = "../dronecan-parser" }
+dronecan-monitor = { path = "../dronecan-monitor" }
+dronecan-analyzer = { path = "../dronecan-analyzer" }
+dronecan-export = { path = "../dronecan-export" }
+
+tokio = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+bytes = { workspace = true }
